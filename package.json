@@ -1,0 +1,26 @@
+{
+  "name": "krpano-tiles-downloader",
+  "version": "1.0.0",
+  "description": "Download all tiles from krpano panorama URLs",
+  "main": "krpano-downloader.js",
+  "scripts": {
+    "start": "node krpano-downloader.js",
+    "download": "node krpano-downloader.js download",
+    "validate": "node krpano-downloader.js validate"
+  },
+  "keywords": [
+    "krpano",
+    "panorama",
+    "tiles",
+    "downloader",
+    "360"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  }
+}
